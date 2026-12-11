@@ -1,0 +1,22 @@
+# FreeCAD 백업 · 임시
+*.FCBak
+*.FCStd1
+_disc_check.stl
+Cycloid_Param.FCStd
+
+# 파이썬
+__pycache__/
+*.pyc
+
+# 영상 · 렌더 · 녹화 (저장소에 올리지 않음)
+*.mp4
+*.mkv
+*.mov
+*.wav
+*.m4a
+renders/
+
+# 개인 설정 · 토큰
+.claude*
+*token*
+.env
