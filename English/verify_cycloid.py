@@ -1,11 +1,11 @@
-﻿# 사이클로이드 프로파일 수치 검증 (FreeCAD 없이 실행)
+# Numerical check of the cycloidal profile (runs without FreeCAD)
 import math
 
-N = 7           # 롤러(688) 7개 -> 디스크 로브 6개, 감속비 6:1
-R = 50.0        # 롤러 피치원 반지름
-E = 3.5         # 편심량
-RR = 8.0        # 688 베어링 외경 16 / 2
-CLR = 0.15      # 출력 공차(프로파일을 이만큼 안쪽으로)
+N = 7           # 7 rollers (688) -> 6 disc lobes, 6:1 ratio
+R = 50.0        # roller pitch radius
+E = 3.5         # eccentricity
+RR = 8.0        # 688 bearing outer diameter 16 / 2
+CLR = 0.15      # output clearance (profile is offset inward by this much)
 RR_EFF = RR + CLR
 
 
@@ -21,7 +21,7 @@ pts = [profile(2 * math.pi * i / M) for i in range(M)]
 rs = [math.hypot(*p) for p in pts]
 print("disc OD = %.3f  root D = %.3f" % (2 * max(rs), 2 * min(rs)))
 
-# 1) 루프/언더컷 검사: 접선 방향이 뒤집히는 곳이 없어야 함
+# 1) Loop/undercut check: the tangent direction must never reverse
 bad = 0
 for i in range(M):
     a, b, c = pts[i - 1], pts[i], pts[(i + 1) % M]
@@ -31,7 +31,7 @@ for i in range(M):
         bad += 1
 print("tangent reversals (undercut):", bad)
 
-# 2) 맞물림 검사: 편심 위치 theta에서 모든 핀까지 최소거리가 RR_EFF로 같아야 함
+# 2) Meshing check: at eccentric angle theta the minimum distance to every pin must equal RR_EFF
 for sign in (1, -1):
     worst = 0
     for th in [k * 0.37 for k in range(17)]:
