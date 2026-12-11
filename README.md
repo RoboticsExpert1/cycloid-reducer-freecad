@@ -11,7 +11,7 @@ Pick the ratio, roller size and eccentricity — get a printable, undercut-free 
 
 <img src="docs/hero.jpg" width="640" alt="3D render of the cycloidal reducer: blue housing, orange cycloidal disc, red crank">
 
-Made by **Suchul Lee** · [YouTube @robotics_expert](https://youtube.com/@robotics_expert)
+Made by **Sucheol Lee** · [YouTube @robotics_expert](https://youtube.com/@robotics_expert)
 
 </div>
 
