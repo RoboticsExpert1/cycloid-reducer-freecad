@@ -112,6 +112,14 @@ exec(open(p, encoding="utf-8").read(), {"__file__": p, "__name__": "__main__"})
 
 원리 확인용으로 PLA로 출력한 감속기입니다. 실제 로봇 관절처럼 큰 하중을 거는 용도로는 **검증하지 않았습니다**.
 
+## 라이선스
+
+소스 공개, **개인 사용 전용**입니다. 오픈소스 라이선스가 아닙니다.
+재배포, 공개 재업로드, 이 자료로 만든 영상·이미지 게시는 저작권자의 사전 서면 허가가 필요합니다.
+전문은 [LICENSE](LICENSE)(한국어, 원본)와 [LICENSE.en.md](LICENSE.en.md)(영어 참고 번역)를 보세요.
+FreeCAD, PySide는 각자의 라이선스를 따릅니다.
+
+이용 허가 문의: **Lsc_robots@naver.com**
 ---
 
 <div align="center">

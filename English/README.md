@@ -114,6 +114,14 @@ Run `python verify_cycloid.py` first — it must report `tangent reversals (unde
 
 A PLA demo built to show how a cycloidal reducer works. It has **not** been validated for the heavy loads of a real robot joint.
 
+## License
+
+Source-available, **personal use only** — this is not an open-source license.
+Redistribution, public re-uploads, and publishing videos or images made with this material require prior written permission from the author.
+See [LICENSE](LICENSE) (Korean, authoritative) and [LICENSE.en.md](LICENSE.en.md) (English courtesy translation).
+FreeCAD and PySide keep their own licenses.
+
+Contact / permission requests: **Lsc_robots@naver.com**
 ---
 
 <div align="center">

@@ -12,6 +12,8 @@ A 3D-printable 6 : 1 cycloidal reducer and a slider-based FreeCAD design helper.
 Each folder is complete on its own: code, models and STL files.
 폴더마다 코드, 모델, STL이 모두 들어 있습니다. 편한 언어 폴더 하나만 쓰면 됩니다.
 
+Personal use only · 개인 사용 전용 — [LICENSE](LICENSE) ([English](LICENSE.en.md))
+
 Made by **Sucheol Lee (이수철)** · [YouTube @robotics_expert](https://youtube.com/@robotics_expert)
 
 </div>
