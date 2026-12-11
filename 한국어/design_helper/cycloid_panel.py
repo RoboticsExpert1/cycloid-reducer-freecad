@@ -12,7 +12,7 @@ FreeCAD 파이썬 콘솔에서 실행:
 import math, os, sys, time, importlib
 
 AUTHOR = "이수철"
-YOUTUBE_URL = "https://youtube.com/@robotics_expert"
+YOUTUBE_URL = "https://youtu.be/q508QXUwUnY"
 
 try:
     HERE = os.path.dirname(os.path.abspath(__file__))
@@ -163,7 +163,7 @@ class Panel(QtWidgets.QWidget):
         t.setStyleSheet("font-size:15pt; font-weight:700;")
         by = QtWidgets.QLabel("만든 사람  " + AUTHOR + " · @robotics_expert")
         by.setStyleSheet("font-size:10pt; color:%s;" % C_SUB)
-        yt = QtWidgets.QPushButton("▶  유튜브 채널 열기")
+        yt = QtWidgets.QPushButton("▶  영상 보기")
         yt.setCursor(QtCore.Qt.PointingHandCursor)
         yt.setMinimumHeight(30)
         yt.setStyleSheet(

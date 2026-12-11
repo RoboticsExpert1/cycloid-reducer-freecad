@@ -5,11 +5,13 @@
 **숫자 몇 개로 새로 만들 수 있는 3D 프린팅 사이클로이드 감속기**
 감속비, 롤러 크기, 편심량을 고르면 언더컷 없는 출력용 모델이 버튼 한 번에 만들어집니다.
 
-[![YouTube](https://img.shields.io/badge/YouTube-@robotics__expert-FF0000?logo=youtube&logoColor=white)](https://youtube.com/@robotics_expert)
+[![영상 보기](https://img.shields.io/badge/%E2%96%B6%20%EC%98%81%EC%83%81%20%EB%B3%B4%EA%B8%B0-FF0000?logo=youtube&logoColor=white)](https://youtu.be/q508QXUwUnY)
 ![FreeCAD](https://img.shields.io/badge/FreeCAD-26.3-orange)
 ![Python](https://img.shields.io/badge/Python-3-blue)
 
-<img src="docs/hero.jpg" width="640" alt="사이클로이드 감속기 3D 렌더: 파란 하우징, 주황 디스크, 빨간 크랭크">
+<a href="https://youtu.be/q508QXUwUnY"><img src="docs/hero.jpg" width="640" alt="영상 보기: 사이클로이드 감속기"></a>
+
+**[▶ 유튜브에서 영상 보기](https://youtu.be/q508QXUwUnY)**
 
 만든 사람 **이수철** · [유튜브 @robotics_expert](https://youtube.com/@robotics_expert)
 
@@ -75,7 +77,7 @@ p = r"<저장소 경로>\한국어\design_helper\cycloid_panel.py"
 exec(open(p, encoding="utf-8").read(), {"__file__": p, "__name__": "__main__"})
 ```
 
-패널 위쪽의 **유튜브 채널 열기** 버튼을 누르면 만든 사람의 채널이 열립니다.
+패널 위쪽의 **영상 보기** 버튼을 누르면 만드는 과정 영상이 열립니다.
 
 <div align="center">
 <img src="docs/model.jpg" width="560" alt="FreeCAD에서 버튼 한 번으로 만든 10:1 모델 (롤러 11개)">
@@ -124,6 +126,6 @@ FreeCAD, PySide는 각자의 라이선스를 따릅니다.
 
 <div align="center">
 
-**FreeCAD와 Claude로 만들었습니다 · [유튜브에서 만드는 과정 보기](https://youtube.com/@robotics_expert)**
+**FreeCAD와 Claude로 만들었습니다 · [유튜브에서 만드는 과정 보기](https://youtu.be/q508QXUwUnY)**
 
 </div>

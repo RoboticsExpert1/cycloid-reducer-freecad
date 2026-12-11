@@ -5,11 +5,13 @@
 **A 3D-printable cycloidal speed reducer you can regenerate with a few numbers.**
 Pick the ratio, roller size and eccentricity — get a printable, undercut-free model in one click.
 
-[![YouTube](https://img.shields.io/badge/YouTube-@robotics__expert-FF0000?logo=youtube&logoColor=white)](https://youtube.com/@robotics_expert)
+[![Watch on YouTube](https://img.shields.io/badge/%E2%96%B6%20Watch%20the%20video-FF0000?logo=youtube&logoColor=white)](https://youtu.be/q508QXUwUnY)
 ![FreeCAD](https://img.shields.io/badge/FreeCAD-26.3-orange)
 ![Python](https://img.shields.io/badge/Python-3-blue)
 
-<img src="docs/hero.jpg" width="640" alt="3D render of the cycloidal reducer: blue housing, orange cycloidal disc, red crank">
+<a href="https://youtu.be/q508QXUwUnY"><img src="docs/hero.jpg" width="640" alt="Watch the video: cycloidal reducer"></a>
+
+**[▶ Watch the video on YouTube](https://youtu.be/q508QXUwUnY)**
 
 Made by **Sucheol Lee** · [YouTube @robotics_expert](https://youtube.com/@robotics_expert)
 
@@ -77,7 +79,7 @@ p = r"<path to repo>\English\design_helper\cycloid_panel.py"
 exec(open(p, encoding="utf-8").read(), {"__file__": p, "__name__": "__main__"})
 ```
 
-The panel header has a **YouTube** button that opens the author's channel.
+The panel header has a **Watch the video** button that opens the build video on YouTube.
 
 <div align="center">
 <img src="docs/model.jpg" width="560" alt="Generated 10:1 model in FreeCAD with eleven rollers">
@@ -126,6 +128,6 @@ Contact / permission requests: **Lsc_robots@naver.com**
 
 <div align="center">
 
-**Built with FreeCAD and Claude · [Watch the build on YouTube](https://youtube.com/@robotics_expert)**
+**Built with FreeCAD and Claude · [Watch the build on YouTube](https://youtu.be/q508QXUwUnY)**
 
 </div>

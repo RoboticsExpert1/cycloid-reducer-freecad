@@ -12,7 +12,7 @@ Run it from the FreeCAD Python console:
 import math, os, sys, time, importlib
 
 AUTHOR = "Sucheol Lee"
-YOUTUBE_URL = "https://youtube.com/@robotics_expert"
+YOUTUBE_URL = "https://youtu.be/q508QXUwUnY"
 
 try:
     HERE = os.path.dirname(os.path.abspath(__file__))
@@ -163,7 +163,7 @@ class Panel(QtWidgets.QWidget):
         t.setStyleSheet("font-size:15pt; font-weight:700;")
         by = QtWidgets.QLabel("Made by  " + AUTHOR + " · @robotics_expert")
         by.setStyleSheet("font-size:10pt; color:%s;" % C_SUB)
-        yt = QtWidgets.QPushButton("▶  Open YouTube channel")
+        yt = QtWidgets.QPushButton("▶  Watch the video")
         yt.setCursor(QtCore.Qt.PointingHandCursor)
         yt.setMinimumHeight(30)
         yt.setStyleSheet(

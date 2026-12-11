@@ -2,7 +2,9 @@
 
 # Cycloidal Reducer 6 : 1 — FreeCAD Design Library
 
-<img src="English/docs/hero.jpg" width="560" alt="3D render of the cycloidal reducer">
+<a href="https://youtu.be/q508QXUwUnY"><img src="English/docs/hero.jpg" width="560" alt="Watch the video: cycloidal reducer"></a>
+
+**[▶ Watch the video · 영상 보기](https://youtu.be/q508QXUwUnY)**
 
 A 3D-printable 6 : 1 cycloidal reducer and a slider-based FreeCAD design helper.
 3D 프린터로 만드는 6 : 1 사이클로이드 감속기와 슬라이더로 설계하는 FreeCAD 도우미.
