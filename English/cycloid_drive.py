@@ -14,7 +14,8 @@ import Part
 from FreeCAD import Vector as V
 
 try:
-    OUT_DIR = os.path.dirname(os.path.abspath(__file__))
+    # the models live in "<repo>/3D Model", next to this language folder
+    OUT_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "3D Model")
 except NameError:
     OUT_DIR = os.getcwd()          # no __file__ when run via exec(): save to the current folder
 

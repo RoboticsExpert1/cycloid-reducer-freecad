@@ -14,7 +14,8 @@ import Part
 from FreeCAD import Vector as V
 
 try:
-    OUT_DIR = os.path.dirname(os.path.abspath(__file__))
+    # 모델은 이 언어 폴더 옆의 "<저장소>/3D Model" 에 있다
+    OUT_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "3D Model")
 except NameError:
     OUT_DIR = os.getcwd()          # exec() 로 실행하면 __file__ 이 없다: 현재 폴더에 저장
 
