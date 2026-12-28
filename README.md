@@ -119,7 +119,7 @@ A PLA demo built to show how a cycloidal reducer works. It has **not** been vali
 
 ## License
 
-[LSC Personal Use License v1.1](LICENSE.en.md) (Korean original: [LICENSE](LICENSE)). Free for personal, non-commercial use. Company or institutional use, redistribution, and publishing content made with these files need prior written permission (section 3-1).
+[LSC Personal Use License v1.2](LICENSE.en.md) (Korean original: [LICENSE](LICENSE)). Free for personal, non-commercial use. You may freely publish videos, photos and posts of what you built if you link to the original YouTube video or channel and, if you changed anything, say what differs from the original (section 3-1). Commercial use, company or institutional use, and redistributing the files need prior written permission.
 
 This is source-available, not an open-source license. FreeCAD and PySide keep their own licenses.
 Contact / permission requests: **Lsc_robots@naver.com**
